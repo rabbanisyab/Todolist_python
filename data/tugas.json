@@ -1,0 +1,119 @@
+[
+    {
+        "id": 0,
+        "judul": "Tugas PKKMB Fakultas",
+        "sub_tugas": [
+            {
+                "judul": "Buat Twibon",
+                "deadline": "2025-08-10T23:59",
+                "selesai": true
+            },
+            {
+                "judul": "Buat Video FIK SLASH dan Perkenalan",
+                "deadline": "2025-08-10T23:59",
+                "selesai": true
+            },
+            {
+                "judul": "Buat video edukatif seputar Teknologi Informasi.",
+                "deadline": "2025-08-11T23:59",
+                "selesai": true
+            },
+            {
+                "judul": "Buat Nametag",
+                "deadline": "2025-08-10T23:59",
+                "selesai": true
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "judul": "Tugas PKKMB Kampus",
+        "sub_tugas": [
+            {
+                "judul": "Pembuatan Akun Saling Jaga",
+                "deadline": "2025-08-10T23:59",
+                "selesai": true
+            },
+            {
+                "judul": "Buat Video Satu Hari Satu Patribera",
+                "deadline": "2025-08-10T23:59",
+                "selesai": true
+            },
+            {
+                "judul": "Buat Video A Day In My Life Patribera Day 2 x Gojek",
+                "deadline": "2025-08-14T16:59",
+                "selesai": true
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "judul": "Tugas Prak Struktur Data",
+        "sub_tugas": [
+            {
+                "judul": "Array dan Structure",
+                "deadline": "2025-09-03T00:00",
+                "selesai": true
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "judul": "Tugas Struktur Data",
+        "sub_tugas": []
+    },
+    {
+        "id": 4,
+        "judul": "Tugas Prak Basis Data",
+        "sub_tugas": [
+            {
+                "judul": "Buat Database Rumah Sakit",
+                "deadline": "2025-09-01T00:00",
+                "selesai": true
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "judul": "Tugas Dasar Pemrograman",
+        "sub_tugas": [
+            {
+                "judul": "Luas Persegi (Kelompok)",
+                "deadline": "2025-09-03T00:00",
+                "selesai": true
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "judul": "Tugas Prak Dasar Pemrograman",
+        "sub_tugas": [
+            {
+                "judul": "Input, Output, dan Variable",
+                "deadline": "2025-09-04T00:00",
+                "selesai": false
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "judul": "Tugas Pancasila",
+        "sub_tugas": [
+            {
+                "judul": "Isu ke-5 Pemerataan Kekayaan Negara",
+                "deadline": "2025-09-28T00:49",
+                "selesai": false
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "judul": "Tugas Agama",
+        "sub_tugas": []
+    },
+    {
+        "id": 9,
+        "judul": "Tugas MABIM 2025",
+        "sub_tugas": []
+    }
+]
